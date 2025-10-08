@@ -1,0 +1,736 @@
+
+/* padrão de computador */
+@media (max-width: 4096px){
+    li{
+        display: inline-block;
+        font-size: 30px;
+        padding-top: 10px;
+        margin-left: 2%;
+    }
+    .reg{
+        margin-left: 45px;
+    }
+    .bg22{
+        height: 50px;
+    }
+
+    .line{
+        height: 70px;
+        padding-top: 10px;
+    }
+    div .c4{
+        font-size: 45px;
+        font-weight: bold;
+        
+    }
+    div .c1{
+        font-size: 45px;
+        font-weight: bold;
+    }
+    .c1{
+        margin-left: 50px;
+    }
+    .recebe{
+        margin-top: 30px;
+        font-weight: bold;
+    }
+    .ajuda{
+        font-weight: bold;
+    }
+    .c6{
+        margin-left: 10%;
+        font-size: 40px;
+    }
+    .c7{
+        font-size: 25px;
+        margin-left: 10%;
+    }
+    .bg19{
+        width: 28%;
+        height: 60%;
+        margin-top: 1%;
+        margin-left: 16%;
+        border-radius: 10px;
+    }
+    .caixa1{
+        color: white;
+        font-size: 30px;
+        margin-top: 20px;
+        
+    }
+    .caixa11{
+        color: white;
+        font-size: 20px;
+        margin-top: 20px;
+        margin-left: 10px;
+    }
+    .caixa111{
+        color: white;
+        font-size: 20px;   
+    }
+    .caixa{
+        color: white;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    .caixa2{
+        color: white;
+        font-size: 20px;
+        margin-top: 30px;
+    }
+    .fill{
+        margin-top: 30px;  
+    }
+    .fill1{
+        width: 400px;
+        height: 50px;
+        margin-top: 10px;
+        border-radius: 10px;  
+    }
+    .fill2{
+        width: 400px;
+        height: 70px;
+        background-color: orangered;
+        color: white;
+        font-size: 30px;
+        font-weight: 900;
+        margin-top: 30px;
+        border-radius: 10px;  
+    }
+    textarea{
+        width: 400px;
+        height: 100px;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+    .s1{
+        background-image: url(../imagem/school.jpeg);
+        background-size: cover;
+        height: 1000px;
+        width: 100%;
+        background-repeat: no-repeat;
+    }
+
+    .lingo{
+        font-size: 35px;
+        font-weight: bold;
+        margin-top: 50px;
+    }
+    .lingo1{
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .s2{
+        margin-top: 35px;
+    }
+    .s21{
+        background-image: url(../imagem/eng.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s22{
+        background-image: url(../imagem/espanhol.png);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s23{
+        background-image: url(../imagem/china.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s21 h1{
+        background-color: black;
+        color: white;
+        font-size: 30px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s21 h3{
+        background-color: black;
+        color: white;
+        font-size: 20px;
+    }
+    .s22 h1{
+        background-color: black;
+        color: white;
+        font-size: 30px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s22 h3{
+        background-color: black;
+        color: white;
+        font-size: 20px;
+    }
+    .s23 h1{
+        background-color: black;
+        color: white;
+        font-size: 30px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s23 h3{
+        background-color: black;
+        color: white;
+        font-size: 20px;
+    }
+
+    .s3{
+        background-color: darkcyan;
+        height: 450px;
+        margin-top: 100px;
+        margin-bottom: 30px;
+    }
+    .offer{
+        margin-bottom: 60px;
+        margin-top: 25px;
+    }
+    .offer1{
+        font-size: 40px;
+        font-weight: bold;
+        color: white;
+        margin-bottom: 30px;
+        padding-top: 20px;
+    }
+    .offer2{
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+    }
+    .offer3{
+        font-size: 20px;
+        font-weight: bold;
+        color: white;
+    }
+    .s31{
+        background-image: url(../imagem/leitura.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s32{
+        background-image: url(../imagem/falar.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s33{
+        background-image: url(../imagem/escutar.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s31 h1{
+        color: black;
+        font-size: 20px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s31 h3{
+        color: white;
+        font-size: 20px;
+    }
+    .s32 h1{
+        color: black;
+        font-size: 20px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s32 h3{
+        color: white;
+        font-size: 20px;
+    }
+    .s33 h1{
+        color: black;
+        font-size: 20px;
+        font-weight: 900;
+        margin-top: 160px;
+    }
+    .s33 h3{
+        color: white;
+        font-size: 20px;
+    }
+
+    .grad{
+        margin-top: 50px;
+    }
+    .pouqui{
+        margin-top: 50px;
+        font-size: 25px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .pouqui1{
+        margin-top: 20px; 
+        font-size: 20px;
+    }
+    .pouqui2{ 
+        font-size: 20px;
+    }
+    .pouqui3{
+        margin-top: -250px;
+        
+        font-size: 20px;        
+    }
+    .pouqui4{
+        
+        font-size: 20px;        
+    }
+    .pouqui5{
+        margin-top: 20px;
+        
+        font-size: 20px;  
+    }
+    .pouqui6{
+       
+        font-size: 20px;    
+    }
+    .button{
+        width: 200px;
+        height: 60px;
+        background-color: orangered;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    
+    .scholl{
+        margin-top: 30px;
+    
+    }
+    .pouquit{
+        margin-top: 50px;
+        font-size: 35px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .pouquit1{
+        
+        font-size: 20px;       
+    }
+    .pouquit2{
+        font-size: 20px;       
+    }
+    .pouquit3{
+        
+        font-size: 20px;     
+    }
+    .pouquit4{
+        font-size: 20px;   
+    }
+    .pouquit5{
+        margin-top: 20px;
+        font-size: 20px; 
+    }
+    .pouquit6{
+        font-size: 20px;       
+    }
+    .button1{
+        width: 200px;
+        height: 60px;
+        background-color: orangered;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+    .sonho{
+        margin-bottom: 30px;
+    }
+
+    
+    .s62{
+        margin-left: 0px;
+    }
+    .s63{
+        margin-left: 0px;
+    }
+    .s61 h3{
+        color: black;
+        font-size: 15px;
+    }
+    .s61 h2{
+        color: red;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    .est11{
+        margin-top: 30px;
+    }
+    .s62 h3{
+        color: black;
+        font-size: 15px;
+    }
+    .s62 h2{
+        color: red;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    .est22{
+        margin-top: 30px;
+    }
+    .s63 h3{
+        color: black;
+        font-size: 15px; 
+    }
+    .s63 h2{
+        color: red;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    .est33{
+        margin-top: 30px;
+    }
+    .est{
+        font-size: 30px;
+        font-weight: bold;
+        margin-top: 30px;
+    }
+    .est1{
+        margin-top: 20px;
+        font-size: 20px;
+    }
+    .est2{
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    
+    
+
+    
+    
+
+    
+
+}
+
+
+
+/* padraõ de tablet */
+@media (max-width: 768px){
+   
+
+}
+
+
+/* padrão de celular */
+@media (max-width: 576px){
+    .s1{
+        background-image: url(../imagem/school.jpeg);
+        background-size: cover;
+        height: 700px;
+        width: 100%;
+        background-repeat: no-repeat;
+    
+    }
+    .c6{
+        margin-left: 15%;
+        font-size: 25px;
+    }
+    .c7{
+        font-size: 20px;
+        margin-left: 10%;
+    }
+
+
+    .bg19{
+        width: 70%;
+        height: 500px;
+        margin-top: 12%;
+        
+        border-radius: 10px;
+    }
+    .caixa1{
+        color: white;
+        font-size: 15px;
+        margin-top: 20px;
+        
+    }
+    .caixa11{
+        color: white;
+        font-size: 10px;
+        margin-top: 5px;
+        
+    }
+    .caixa111{
+        color: white;
+        font-size: 10px;
+        
+    }
+    .caixa{
+        color: white;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    .caixa2{
+        color: white;
+        font-size: 20px;
+        margin-top: 30px;
+    }
+    .fill{
+        margin-top: 30px;
+        
+    }
+    .fill1{
+        width: 80%;
+        height: 30px;
+        margin-top: 10px;
+        border-radius: 10px;
+        
+    }
+    .fill2{
+        width: 80%;
+        height: 30px;
+        background-color: orangered;
+        color: white;
+        font-size: 15px;
+        font-weight: 900;
+        margin-top: 30px;
+        border-radius: 10px;
+        
+    }
+    textarea{
+        width: 80%;
+        height: 70px;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+
+    li{
+        display: block;
+        background-color: gainsboro;
+    }
+    .menus{
+        margin-top: 50px;
+        display: none;
+    }
+    body:has(#mostrar:target) .menus{
+        display: block;
+    }
+    .menu2{
+        display: none;
+
+    }
+    body:has(#mostrar:target) .menu{
+        display: none;
+    }
+
+    body:has(#mostrar:target) .menu2{
+        display: block;
+    }
+    .ling{
+        margin-top: 0;
+    }
+    body:has(#mostrar:target) .ling
+    {
+        margin-top: 300px;
+    }
+    .s21{
+        background-image: url(../imagem/eng.jpg);
+        height: 250px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s22{
+        background-image: url(../imagem/espanhol.png);
+        height: 250px;
+        width: 300px;
+        border: 20px solid white;
+    }
+    .s23{
+        background-image: url(../imagem/china.jpg);
+        height: 200px;
+        width: 300px;
+        border: 20px solid white;
+    }
+
+    .s3{
+        background-color: darkcyan;
+        height: 1000px; 
+    }
+
+    .grad{
+        margin-top: 30px;
+    }
+    .pouqui{
+        margin-top: 50px;
+        font-size: 25px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .pouqui1{
+        margin-top: 20px; 
+        font-size: 20px;
+    }
+    .pouqui2{ 
+        font-size: 20px;
+    }
+    .pouqui3{
+        margin-top: 30px;
+        font-size: 20px;        
+    }
+    .pouqui4{
+        
+        font-size: 20px;        
+    }
+    .pouqui5{
+        margin-top: 20px;
+        
+        font-size: 20px;  
+    }
+    .pouqui6{
+       
+        font-size: 20px;    
+    }
+    .button{
+        width: 200px;
+        height: 60px;
+        background-color: orangered;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+
+    .bg21{
+        height: 800px;
+    }
+    .pouquit{
+        
+        font-size: 25px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .pouquit1{
+        
+        font-size: 20px;       
+    }
+    .pouquit2{
+        font-size: 20px;       
+    }
+    .pouquit3{
+        
+        font-size: 20px;       
+    }
+    .pouquit4{
+        font-size: 20px;     
+    }
+    .pouquit5{
+        
+        font-size: 20px;    
+    }
+    .pouquit6{
+        font-size: 20px;      
+    }
+    .button1{
+        width: 200px;
+        height: 60px;
+        background-color: orangered;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+    }
+    
+
+    .imgs61{
+        margin-bottom: 4px;
+    }
+    .imgs62{
+        margin-top: 50px;
+    }
+    .imgs63{
+        margin-top: 50px;
+    }
+    .s62{
+        margin-left: 0;
+    }
+    .s63{
+        margin-left: 0;
+    }
+    .s61 h3{
+        color: black;
+        font-size: 15px;
+    }
+    .s61 h2{
+        color: red;
+        font-size: 20px;
+        
+    }
+    .est11{
+        margin-top: 30px;
+    }
+    .s62 h3{
+        color: black;
+        font-size: 15px;
+    }
+    .s62 h2{
+        color: red;
+        font-size: 20px;
+    }
+    .est22{
+        margin-top: 30px;
+    }
+    .s63 h3{
+        color: black;
+        font-size: 15px; 
+    }
+    .s63 h2{
+        color: red;
+        font-size: 20px;
+    }
+    .est2{
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+    .est{
+        font-size: 30px;
+        font-weight: bold;
+        
+    }
+    .s31{
+        margin-bottom: 50px;
+    }
+    .s32{
+        margin-bottom: 50px;
+    }
+    .s33{
+        margin-bottom: 50px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+

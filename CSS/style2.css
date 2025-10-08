@@ -1,0 +1,68 @@
+/* padrão de computador */
+@media (max-width: 4096px){
+    
+    
+
+}
+
+
+/* padraõ de tablet */
+@media (max-width: 768px){
+    
+
+}
+
+
+/* padrão de celular */
+@media (max-width: 576px){
+   
+    li{
+    width: 90%;
+    font-size: 35px;
+    line-height: 100px;
+    padding-left: 25px;
+   }
+   .lii{
+    color: purple;
+   }
+   .tt1{
+    margin-left: 120px;
+   }
+   .tt2{
+    margin-left: 310px;
+   }
+   .tt3{
+    margin-left: 180px;
+   }
+   .menu{
+    text-align: left;
+   }
+   .menuVivo{
+    text-align: right;
+   
+   }
+   .menuVivo img{
+    margin-right: 25px;
+   }
+   #ativar:target{
+    display: block;
+
+   }
+   body:has(#ativar:target) .imgmenuVivo{
+    display: none;
+   }
+   body:has(#ativar:target) .X{
+    display: block;
+   }
+   a{
+    text-decoration: none;
+   }
+   .X{
+    font-size: 40px;
+    margin-right: 10px;
+    color: black;
+
+   }
+
+}
+
